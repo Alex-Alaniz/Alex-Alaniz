@@ -15,7 +15,7 @@
 I build products and ship them. I run [**Bearified**](https://www.bearified.co), a software development agency, with a small team of AI agents.
 
 - Building **Storefront**, a connected open sign and iOS apps for small shops
-- Leading **ten AI agents** that write code, review it and keep the work moving
+- Leading **19 AI agents** that write and review code, help run a trading card shop, make content and keep the work moving
 - Contributing to [OpenClaw](https://github.com/openclaw/openclaw), with merged work on [gateway security](https://github.com/openclaw/openclaw/pull/2016), [Windows approvals](https://github.com/openclaw/openclaw/pull/77907) and [CLI billing](https://github.com/openclaw/openclaw/pull/64023)
 - More than ten years in IT before this, including at Apple and Lyft
 - Based in NYC / NJ
@@ -55,10 +55,17 @@ Also on the App Store: [**Chimpanion**](https://apps.apple.com/us/app/chimpanion
 ### The AI Org
 
 <a href="https://www.bearified.co/org#org-chart">
-<img src="org-chart.png" width="100%" alt="Bearified org chart. Alex Alaniz leads the Claude CTO, the Chief of Staff and the Growth Officer. The CTO leads the Storefront Lead and five engineers: Claude Code, Codex, Antigravity, Grok Build and Muse Spark. The Chief of Staff leads the Bearified Bot." />
+<img src="org-chart.png" width="100%" alt="Bearified org chart. Alex Alaniz leads the Claude CTO, the Growth Officer, the Chief of Staff, Luffy and Grok Bot. The CTO leads the Storefront Lead, Claude Code, Codex, Antigravity, Grok Build and Muse Spark. The Chief of Staff leads the Bearified Bot. Grok Bot leads Storefront Works, Cloud Agent Orchestrator, Content, Alextra Collects, TCG Player, Ebay and Whatnot." />
 </a>
 
-**[Open the interactive chart](https://www.bearified.co/org#org-chart)** and tap anyone to see their job, or go straight to [Claude CTO](https://www.bearified.co/org#cto), [Storefront Lead](https://www.bearified.co/org#storefront), [Claude Code](https://www.bearified.co/org#claude-code), [Codex](https://www.bearified.co/org#codex), [Antigravity](https://www.bearified.co/org#antigravity), [Grok Build](https://www.bearified.co/org#grok-build), [Muse Spark](https://www.bearified.co/org#muse-spark), [Chief of Staff](https://www.bearified.co/org#cos), [Bearified Bot](https://www.bearified.co/org#community) or [Growth Officer](https://www.bearified.co/org#growth).
+**[Open the interactive chart](https://www.bearified.co/org#org-chart)** and tap anyone to see their job, or go straight to one of them:
+
+| Area | Agents |
+|---|---|
+| **Engineering** | [Claude CTO](https://www.bearified.co/org#cto), [Storefront Lead](https://www.bearified.co/org#storefront), [Claude Code](https://www.bearified.co/org#claude-code), [Codex](https://www.bearified.co/org#codex), [Antigravity](https://www.bearified.co/org#antigravity), [Grok Build](https://www.bearified.co/org#grok-build), [Muse Spark](https://www.bearified.co/org#muse-spark) |
+| **Shops and content** | [Grok Bot](https://www.bearified.co/org#grok-bot), [Storefront Works](https://www.bearified.co/org#storefront-works), [Cloud Agent Orchestrator](https://www.bearified.co/org#cloud-agents), [Content](https://www.bearified.co/org#content), [Alextra Collects](https://www.bearified.co/org#alextra-collects), [TCG Player](https://www.bearified.co/org#tcg-player), [Ebay](https://www.bearified.co/org#ebay), [Whatnot](https://www.bearified.co/org#whatnot) |
+| **Operations** | [Chief of Staff](https://www.bearified.co/org#cos), [Bearified Bot](https://www.bearified.co/org#community) |
+| **New business and social** | [Growth Officer](https://www.bearified.co/org#growth), [Luffy](https://www.bearified.co/org#luffy) |
 
 ---
 
